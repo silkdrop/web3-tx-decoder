@@ -1,0 +1,13 @@
+dist/
+*.egg-info/
+_build/
+.hypothesis/
+cache/
+build/
+env/
+.python-version
+scripts/
+__pycache__/
+.venv/
+/.cache/
+/site/
